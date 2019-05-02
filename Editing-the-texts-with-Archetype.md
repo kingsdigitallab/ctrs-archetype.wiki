@@ -22,8 +22,32 @@ To view or edit a text, first find it using the Search Page (see previous sectio
 
 You'll arrive on the Text Viewer / Editor page. By default the Viewer shows the transcription. 
 
-Move you mouse over the 
+If you move your mouse over the grey horizontal bar above the large central text area additional icons will appear. 
+
+The first icon is a drop down that allows you to switch between the Transcription and the Translation. 
+
+The second icon looks like a pencil and works as a toggle button between the viewing (default) and editing modes. You'll need to click that if you want to edit the text. In editing mode a new **editorial toolbar** is shown above the text area.
+
+In editing mode any change made to the text is automatically saved in the database. You can also make back-ups from time to time by clicking the Save button in the editorial toolbar. If you inadvertently lose your content, please contact us and we'll restore a backup from the database.
+
+### Importing a new text from MS Word
+
+Once in editing mode, you can paste a text copied from MS Word. Then click the 'Auto-markup' icon in the editorial toolbar. This will automatically convert special notations to XML (e.g. //f.215.ra// or [Quomodo]).
+
+### Marking up the content
+
+All the mark up is available as buttons in the Editorial Toolbar. To mark up part of the text, just highlight it with your cursor or mouse then click the appropriate button in the toolbar. All marked-up text should have coloured background and either a recognisable notation or a small label indicating the nature of the markup.
+
+To un-mark part of the text, place your cursor anywhere within that part then click the cross icon in the editorial toolbar.
 
 ## Checking the V-Unsettled regions
+
+There is a special web page to help you verify that all the unsettled regions match across the MS-texts of the same version. You can access it by clicking the version name (e.g. Scotichronicon) next to the MS shelfmark in the Text Viewer page.
+
+Please make sure your browser window is maximised otherwise the layout may not be optimal for comparing the regions.
+
+The page will display one column per MS-text for a particular version. The unsettled regions are displayed as separate cells in each column, in the same order as they occur in the text. You can use this to check that the content of the regions match and there are no omission or superfluous region.
+
+This will of course only start to be useful once you are editing your second (or later) text. It is advised to keep this page open in a browser tab while you make corrections to the unsettled mark-up in other tabs. Each time you correct something you can refresh the comparison web page, it should immediately reflect your latest changes.
 
 ## Re-indexing the content
