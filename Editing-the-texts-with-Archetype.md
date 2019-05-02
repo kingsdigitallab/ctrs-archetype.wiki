@@ -2,7 +2,7 @@ Editorial environment: https://ctrs-archetype-stg.kdl.kcl.ac.uk/
 
 In order to see site your browser may show you a pop-up asking for your username and password, this is your **KDL/LDAP password**.
 
-Once you are on the site, you should log in again with your **Archetype password**. To do so, click the link 'Log in to see all the content.' in the footer of the home page. **Please make sure you are always logged in while using the site** otherwise you won't see all the content and the following instructions won't match what you see on screen.
+Once you are on the site, you should log in again with your **Archetype password**. To do so, click the link 'Log in to see all the content.' in the footer of the home page. **Please make sure you are always logged in while using the site** otherwise you won't see all the content and the following instructions won't match what you see on screen. To check that you are logged in, just look at the footer, it should say "You are logged in as XXX".
 
 In both cases the username is the first letter of your first name followed by your last name (without space, only lowercase characters).
 
