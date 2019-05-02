@@ -50,4 +50,8 @@ The page will display one column per MS-text for a particular version. The unset
 
 This will of course only start to be useful once you are editing your second (or later) text. It is advised to keep this page open in a browser tab while you make corrections to the unsettled mark-up in other tabs. Each time you correct something you can refresh the comparison web page, it should immediately reflect your latest changes.
 
+Note that the MS name at the top of each column is a hyperlink to the Text Viewer.
+
 ## Re-indexing the content
+
+After adding more text in the database, you can re-index the content so the search page will recognise search keywords matching newly entered text. To do so, just follow the 'Indexing' link in the footer, on the indexing page tick the checkbox on the left of "Text" then click the "Reindex" button.
