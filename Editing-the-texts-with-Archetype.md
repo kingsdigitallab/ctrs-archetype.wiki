@@ -12,15 +12,13 @@ Click the 'Search' item in the top navigation of the website from any web page t
 
 The search page lists all the MS-Texts for the Declaration. Note that the list contains separate entries for the Transcription and the Translation.
 
-You can use filters (or "facets") on the left hand side to narrow down the listing by Version or by Translation/Transcription.
+You can use filters (or "**facets**") on the left hand side to narrow down the listing by Version or by Translation/Transcription.
 
 There is also a free text search input box in the top left corner of the search. You can use this to quickly find a text either by it content (e.g. search for Quomodo or scotorum) or by its metadata such as shelfmark, archive or version (e.g. search for NRS or 26/48).
 
 ## Editing a MS-text
 
-To view or edit a text, first find it using the Search Page (see previous section), and click the corresponding 'View' button in the search result.
-
-You'll arrive on the Text Viewer / Editor page. By default the Viewer shows the transcription. 
+To view or edit a text, first find it using the Search Page (see previous section), and click the corresponding 'View' button in the search result. You'll arrive on the **Text Viewer / Editor page**.
 
 If you move your mouse over the grey horizontal bar above the large central text area additional icons will appear. 
 
@@ -28,7 +26,7 @@ The first icon is a drop down that allows you to switch between the Transcriptio
 
 The second icon looks like a pencil and works as a toggle button between the viewing (default) and editing modes. You'll need to click that if you want to edit the text. In editing mode a new **editorial toolbar** is shown above the text area.
 
-In editing mode any change made to the text is automatically saved in the database. You can also make back-ups from time to time by clicking the Save button in the editorial toolbar. If you inadvertently lose your content, please contact us and we'll restore a backup from the database.
+In editing mode any change made to the text is automatically saved in the database. You can also make **backups** from time to time by clicking the Save button in the editorial toolbar. If you inadvertently lose your content, please contact us and we'll restore a backup from the database.
 
 ### Importing a new text from MS Word
 
@@ -36,9 +34,9 @@ Once in editing mode, you can paste a text copied from MS Word. Then click the '
 
 ### Marking up the content
 
-All the mark up is available as buttons in the Editorial Toolbar. To mark up part of the text, just highlight it with your cursor or mouse then click the appropriate button in the toolbar. All marked-up text should have coloured background and either a recognisable notation or a small label indicating the nature of the markup.
+All the mark up is available as buttons in the **Editorial Toolbar**. To mark up part of the text, just highlight it with your cursor or mouse then click the appropriate button in the toolbar. All marked-up text should have coloured background and either a recognisable notation or a small label indicating the nature of the markup.
 
-To un-mark part of the text, place your cursor anywhere within that part then click the cross icon in the editorial toolbar.
+To **un-mark** part of the text, place your cursor anywhere within that part then click the cross icon in the editorial toolbar.
 
 ## Checking the V-Unsettled regions
 
