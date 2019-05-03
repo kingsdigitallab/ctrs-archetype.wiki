@@ -10,6 +10,8 @@ In both cases the username is the first letter of your first name followed by yo
 
 Click the 'Search' item in the top navigation of the website from any web page to reach the Search page.
 
+![Search](https://github.com/kingsdigitallab/ctrs-archetype/blob/master/doc/images/ctrs-search.png?raw=true)
+
 The search page lists all the MS-Texts for the Declaration. Note that the list contains separate entries for the Transcription and the Translation.
 
 You can use filters (or "**facets**") on the left hand side to narrow down the listing by Version or by Translation/Transcription.
@@ -19,6 +21,8 @@ There is also a free text search input box in the top left corner of the search.
 ## Editing a MS-text
 
 To view or edit a text, first find it using the Search Page (see previous section), and click the corresponding 'View' button in the search result. You'll arrive on the **Text Viewer / Editor page**.
+
+![Editor](https://github.com/kingsdigitallab/ctrs-archetype/blob/master/doc/images/ctrs-editor.png?raw=true)
 
 If you move your mouse over the grey horizontal bar above the large central text area additional icons will appear. 
 
@@ -42,6 +46,8 @@ To **un-mark** part of the text, place your cursor anywhere within that part the
 
 There is a special web page to help you verify that all the unsettled regions match across the MS-texts of the same version. You can access it by clicking the version name (e.g. Scotichronicon) next to the MS shelfmark in the Text Viewer page.
 
+![Regions](https://github.com/kingsdigitallab/ctrs-archetype/blob/master/doc/images/ctrs-regions.png?raw=true)
+
 Please make sure your browser window is maximised otherwise the layout may not be optimal for comparing the regions.
 
 The page will display one column per MS-text for a particular version. The unsettled regions are displayed as separate cells in each column, in the same order as they occur in the text. You can use this to check that the content of the regions match and there are no omission or superfluous region.
@@ -53,3 +59,5 @@ Note that the MS name at the top of each column is a hyperlink to the Text Viewe
 ## Re-indexing the content
 
 After adding more text in the database, you can re-index the content so the search page will recognise search keywords matching newly entered text. To do so, just follow the 'Indexing' link in the footer, on the indexing page tick the checkbox on the left of "Text" then click the "Reindex" button.
+
+![Index](https://github.com/kingsdigitallab/ctrs-archetype/blob/master/doc/images/ctrs-index.png?raw=true)
