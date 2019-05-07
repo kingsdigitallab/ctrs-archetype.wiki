@@ -34,7 +34,7 @@ In editing mode any change made to the text is automatically saved in the databa
 
 ### Importing a new text from MS Word
 
-Once in editing mode, you can paste a text copied from MS Word. Then click the 'Auto-markup' icon in the editorial toolbar. This will automatically convert special notations to XML (e.g. //f.215.ra// or [Quomodo]).
+Once in editing mode, you can paste a text copied from MS Word. Then click the 'Auto-markup' icon in the editorial toolbar. This will automatically convert the agreed notational conventions to XML (e.g. //f.215.ra// or [Quomodo]).
 
 ### Marking up the content
 
