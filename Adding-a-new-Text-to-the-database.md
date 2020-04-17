@@ -4,7 +4,11 @@
 
 3. To add a new Item Part, click the ["Add Item Part" button](https://ctrs-archetype-stg.kdl.kcl.ac.uk/admin/digipal/itempart/add/) in the top right corner.
 
-4. Fill in the Repository, Shelfmark and Locus, as illustrated below. Note that the repository probably exists in the database, in that case to make sure you reference it, make use of the autocomplete suggestions that appear as you start typing the city name, then select the relevant entry if present. Leave the other fields blank and click 'Save and Continue Editing' in the bottom right corner to confirm.
+4. Fill in the Repository, Shelfmark and Locus fields, as illustrated below. 
+
+Note that the repository probably exists in the database already. In that case make use of the autocomplete suggestions that appear as you start typing the city name, then select the relevant entry if present. 
+
+Leave the other fields blank and click 'Save and Continue Editing' in the bottom right corner to confirm.
 
 ![1](https://github.com/kingsdigitallab/ctrs-archetype/blob/develop/doc/images/add-item-part-1.png?raw=true)
 
